@@ -1,0 +1,7 @@
+## Validity Info
+
+| **Data field on digital licence** | **Data elements as listed in ISO-18013-5** | **Encoding Format** | **length** | **Specifications**                                  | **presence** <br> (according to ISO-18013-5) | **Value(s)**                                                                  |
+|-----------------------------------|--------------------------------------------|---------------------|------------|-----------------------------------------------------|----------------------------------------------|-------------------------------------------------------------------------------|
+| MOS creation timestamp            | signed                                     | tdate               |            | RFC 3339: Date and Time on the Internet: Timestamps | M                                            | #0("2025-01-01T01:23:45Z")                                                    |
+| Timestamp from when MSO is valid  | validFrom                                  | tdate               |            | RFC 3339: Date and Time on the Internet: Timestamps | M                                            | #0("2025-01-01T01:23:45Z") <br> Must be equal or later than signed timestamp. |
+| Timestamp until MSO is valid      | validUntil                                 | tdate               |            | RFC 3339: Date and Time on the Internet: Timestamps | M                                            | #0("2025-12-31T23:59:59Z") <br> Should be later than validFrom timestamp      |
